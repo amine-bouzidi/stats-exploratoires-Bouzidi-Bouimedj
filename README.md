@@ -1,6 +1,6 @@
 # Test de Bechdel et budget des films : les films qui donnent la parole aux femmes sont-ils moins financés ?
 
-**Équipe :** BOUZIDI Mohamed Amine, Wafi BOUIMEDJ · Statistiques exploratoires · 16 décembre 2026
+**Équipe :** BOUZIDI Mohamed Amine, BOUIMEDJ Wafi · Statistiques exploratoires · 16 décembre 2026
 
 **Jeu de données :** Test de Bechdel, films de 1970 à 2013 ([fiche](catalogue/bechdel/FICHE.md))
 
