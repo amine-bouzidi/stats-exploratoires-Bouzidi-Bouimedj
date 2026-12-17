@@ -63,7 +63,7 @@ Nous avons travaillé ensemble, à parts égales, sur l'intégralité du projet.
 Nous avons utilisé **Claude (Anthropic)** :
 
 - pour le code ;
-- pour vérifier le notebook par rapport aux critères du cours, ajouter la phrase de lecture de la partie 1.2 et mettre la citation du jeu en conformité avec la fiche ;
+- pour vérifier le notebook par rapport aux critères du cours;
 - pour rédiger ce README.
 
 Le notebook a ensuite été réexécuté de bout en bout, sans erreur, et les chiffres des interprétations ont été comparés aux sorties du code.
