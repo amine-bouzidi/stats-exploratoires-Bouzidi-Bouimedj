@@ -19,8 +19,8 @@ Les données viennent de FiveThirtyEight (licence CC BY 4.0), à partir de Bechd
 ## Reproduire l'analyse
 
 ```bash
-git clone https://github.com/amine-bouzidi/Projet-Statistiques-.git
-cd Projet-Statistiques-
+git clone https://github.com/amine-bouzidi/stats-exploratoires-Bouzidi-Bouimedj.git
+cd stats-exploratoires-Bouzidi-Bouimedj
 pip install -r requirements.txt
 jupyter lab notebooks/analyse.ipynb
 ```
